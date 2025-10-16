@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <title>DocuTok</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="document-title">Chat with your documents</h1>
+      <h3 class="file-name" id="file-name"></h3>
+
+      <!-- File upload section -->
+      <div class="upload-container" id="upload-container">
+        <div class="upload-box">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <h2>Upload a document to get started</h2>
+          <p>Only .txt and .pdf files are supported</p>
+          <input type="file" id="file-input" accept=".txt,.pdf" style="display: none" />
+          <button class="btn btn-primary" id="upload-btn">Choose File</button>
+          <p class="upload-status" id="upload-status"></p>
+        </div>
+      </div>
+
+      <!-- Chat section (initially hidden) -->
+      <div class="chat-container" id="chat-container" style="display: none">
+        <div class="chat-header">
+          <button class="btn back-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">
+              <path d="m313-440 224 224-57 56-320-320 320-320 57 56-224 224h487v80H313Z" />
+            </svg>
+          </button>
+        </div>
+        <div class="chat-history">
+          <!-- Messages will appear here -->
+        </div>
+        <div class="messages">
+          <textarea name="chat-input" id="chat-input" rows="1" placeholder="Ask a question... (Ctrl + Enter to send)"></textarea>
+          <button class="btn" id="send-btn">Send</button>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
